@@ -84,6 +84,8 @@ The tables are in third normal form for the current requirements: account facts 
 | `/loans` | View borrowed and lent items |
 | `/loans/<id>/return` | Mark a loan returned |
 
+The fuller requirements analysis, ER design, relational schema, and normalization notes are in [`docs/project-design.md`](docs/project-design.md). The manual test steps are in [`docs/manual-test-plan.md`](docs/manual-test-plan.md); fill in observed results only after running each case.
+
 ## Suggested course submission additions
 
 - Draw a final ER diagram in the format required by your instructor and include the relational schema and normalization explanation in the report.
